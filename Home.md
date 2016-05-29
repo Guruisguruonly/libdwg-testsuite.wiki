@@ -1,6 +1,4 @@
-Welcome to the libdwg-testsuite wiki!
-
-### Need for Testsuite
+### Need for Libdwg Testsuite
 libdwg can read DWG files but with few errors. This testsuite can locate errors and create benchmarks for accuracy in reading DWG files.
 ### Basic Working of Testsuite
 libdwg has a program dwg-dxf which converts dwg files to dxf files.
