@@ -8,4 +8,5 @@ Testsuite requires two input files. First a DWG file and second a corresponding 
 
 ![](https://sourceforge.net/p/libdwg-testsuite/wiki/Home/attachment/LIBDWGTESTSUITE-SCHEMATIC-01.png)
 
+### Screenshot
 ![](https://a.fsdn.com/con/app/proj/libdwg-testsuite/screenshots/Screenshot.png)
