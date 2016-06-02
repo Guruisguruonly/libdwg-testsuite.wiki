@@ -6,8 +6,8 @@ Install as per the instructions given by libdwg.
 sudo ln -s /path/to/libdwg-code/programs/dwg-dxf /usr/local/bin/
 
 ### Install Dependencies
-sudo apt-get install php5 php-pear
-sudo pear install Console_Table-1.3.0
+`sudo apt-get install php php-pear`
+`sudo pear install Console_Table-1.3.0`
 
 ### Download libdwg-testsuite
 Download the latest libdwg-testsuite-x.x.tar.bz2 file.
